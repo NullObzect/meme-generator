@@ -1,0 +1,35 @@
+{
+  "bundler": "vite",
+  "projectName": "meme-generator",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "pnpm",
+  "includeExamples": false,
+  "tailwind": true,
+  "projectPreset": "default",
+  "routerOnly": false,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "sqlite"
+    }
+  },
+  "git": true,
+  "install": true,
+  "intent": true,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "biome",
+    "cloudflare",
+    "compiler",
+    "db",
+    "drizzle",
+    "mcp",
+    "oRPC",
+    "paraglide",
+    "t3env",
+    "shadcn",
+    "store",
+    "tanstack-query"
+  ]
+}
